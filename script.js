@@ -3,10 +3,10 @@ const mobileMenu = document.querySelector('#mobile-menu');
 
 if (menuButton && mobileMenu) {
   menuButton.addEventListener('click', () => {
-    const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
-    menuButton.setAttribute('aria-expanded', String(!isExpanded));
-    mobileMenu.hidden = isExpanded;
-    menuButton.setAttribute('aria-label', isExpanded ? 'Open navigation' : 'Close navigation');
+    const expanded = menuButton.getAttribute('aria-expanded') === 'true';
+    menuButton.setAttribute('aria-expanded', String(!expanded));
+    mobileMenu.hidden = expanded;
+    menuButton.setAttribute('aria-label', expanded ? 'Open navigation' : 'Close navigation');
   });
 
   mobileMenu.querySelectorAll('a').forEach((link) => {
