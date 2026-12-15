@@ -2,7 +2,7 @@
 
 A responsive personal portfolio for internship and early-career software opportunities.
 
-**Primary professional contact:** [LinkedIn]( https://www.linkedin.com/in/sebastian-danquah-761a98346/ )  
+**Primary professional contact:** [LinkedIn](https://www.linkedin.com/in/sebastian-danquah-761a98346/)  
 **Portfolio website:** https://sebastiandanquah-79.github.io/portfolio/  
 **GitHub:** https://github.com/SebastianDanquah-79  
 **GhanaPathFinder:** https://ghanapathfinder.com
