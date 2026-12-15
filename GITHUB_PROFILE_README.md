@@ -24,7 +24,7 @@ These are active learning areas; I do not present them as professional-level ski
 ## Selected links
 
 - [Personal portfolio](https://sebastiandanquah-79.github.io/portfolio/)
-- [LinkedIn]( https://www.linkedin.com/in/sebastian-danquah-761a98346/ )
+- [LinkedIn](https://www.linkedin.com/in/sebastian-danquah-761a98346/)
 - [GitHub repositories](https://github.com/SebastianDanquah-79)
 - [GhanaPathFinder](https://ghanapathfinder.com)
 
